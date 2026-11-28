@@ -1,0 +1,625 @@
+/* --- RESET Y ESTILOS GLOBALES --- */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url("../img/bg.webp");
+    background-repeat: repeat-y;
+    background-position: top center;
+    background-color: #2a3132;
+    color: white;
+}
+
+main {
+    padding-top: 90px; /* Para evitar que la barra fija tape el contenido */
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    background-color: #2a3132;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.menu img {
+   width: 45px;
+   height: 45px;
+   display: block;
+}
+
+.menu li a:hover {
+  color: #B3F89F;
+}
+
+.navbar h1 {
+    font-size: 1.5rem;
+    color: #FDFFB9;
+    background-color: transparent;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 50%; /* Evita que ocupe todo el espacio y choque con el menú */
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 10px;
+    }
+
+    .menu {
+        gap: 10px;
+        font-size: 11px;
+    }
+
+    .menu img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .navbar h1 {
+        font-size: 0.95rem;
+        max-width: 45%;
+    }
+}
+
+/* --- BANNER PRINCIPAL (INDEX) --- */
+.banner {
+    position: relative;
+    height: 100vh;
+    background-image: url("../img/banner.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.banner h1 {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    background-color: transparent;
+    color: #B3F89F;
+    font-weight: 400;
+    width: 100%;
+    padding: 0 20px;
+    font-family: "Alfa Slab One", serif;
+
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+/* --- SECCIONES DE INDEX --- */
+.s1, .d1 {
+    width: 80%;
+    max-width: 1200px;
+    padding: 40px;
+    background-color: #555691;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10vh auto;
+    gap: 40px;
+}
+
+.s1 .s11, .d11 {
+  flex: 1;
+  background-color: #555691;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.s1 .s11 h1, .d11 h1 {
+  color: #FDFFB9;
+  background-color: transparent;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+.s1 .s12 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.s1 .s12 img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* --- TÍTULOS GENERALES --- */
+.hed h1, .hed h2, .intlibreria, .intactores, .actores-capitulo h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  background-color: transparent;
+  color: #B3F89F;
+  margin: 8vh 0 4vh 0;
+}
+
+#discord, #redes {
+    scroll-margin-top: 10vh;
+}
+
+/* --- DISCORD WIDGET --- */
+.d12 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.d12 iframe {
+  width: 100%;
+  max-width: 350px;
+  height: 450px;
+  border-radius: 15px;
+}
+
+/* --- SECCIÓN REDES (INDEX) --- */
+.r1 {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto 10vh auto;
+    display: flex;
+    gap: 30px;
+}
+
+.r-card {
+    flex: 1;
+    padding: 30px;
+    background-color: #555691;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.r-card a {
+    text-decoration: none;
+    color: #FDFFB9;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.r-card a:hover {
+  color: #B3F89F;
+}
+
+.r-card img {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* --- LIBRERÍA Y ACTORES (Rejillas Grid) --- */
+.libreria {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto 10vh auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: #555691;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #555691;
+}
+
+.card h2 {
+    color: #FDFFB9;
+    background-color: #555691;
+    font-size: 1.5rem;
+    margin: 15px 0;
+}
+
+.btn-ver {
+    margin-top: 15px;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #B3F89F;
+    color: black;
+    font-weight: bold;
+    border-radius: 10px;
+    align-self: center;
+    transition: opacity 0.2s;
+}
+
+.btn-ver:hover {
+    opacity: 0.8;
+}
+
+#actores {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto 10vh auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.act {
+    background-color: #555691;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.act img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 15px;
+    background-color: #555691;
+}
+
+.actorlink {
+    margin-top: 15px;
+    text-decoration: none;
+    color: #FDFFB9;
+    text-align: center;
+    font-weight: 500;
+}
+
+.actorlink:hover {
+  color: #B3F89F;
+}
+
+/* --- LISTA DE CAPÍTULOS (`listacap.html`) --- */
+.fandub {
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+    background-color: #555691;
+    padding: 40px;
+    border-radius: 25px;
+}
+
+#imagenFandub {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.fandub p {
+    color: #FDFFB9;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.fandub h2 {
+    color: #B3F89F;
+    margin: 30px 0 15px 0;
+}
+
+.lista {
+    background-color: #2a3132;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+#capitulos, #shorts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#capitulos li, #shorts li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(179, 248, 159, 0.2);
+}
+
+#capitulos li:last-child, #shorts li:last-child {
+    border-bottom: none;
+}
+
+#capitulos span, #shorts span {
+    color: white;
+    text-align: left;
+    padding-right: 15px;
+}
+
+#capitulos .btn-ver, #shorts .btn-ver {
+    width: auto;
+    padding: 6px 15px;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* --- REPRODUCTOR (`repro.html`) --- */
+.repro {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    background-color: #555691;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.repro iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+#actores-cap {
+    width: 80%;
+    max-width: 1200px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.actor-card {
+    padding: 20px;
+    background-color: #555691;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+}
+
+.persona {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: transparent;
+    flex: 1;
+}
+
+.persona img {
+    width: 90px;     /* Ancho fijo exacto */
+    height: 90px;    /* Alto fijo exacto */
+    object-fit: cover; /* Mantiene la proporción recortando los excesos para que todas midan igual */
+    border-radius: 12px;
+}
+
+.persona p, .persona a {
+    margin-top: 8px;
+    color: #FDFFB9;
+    font-size: 0.9rem;
+    text-align: center;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+/* Fuerza contain a cualquier etiqueta <img> cuyo atributo src termine en .png */
+img[src$=".png"], 
+img[src$=".PNG"] {
+    object-fit: contain !important;
+}
+
+/* --- FICHA DE ACTOR (`ficha.html`) --- */
+.info-actor {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #555691;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+#imagenActor {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid #B3F89F;
+}
+
+.redes-actor h2, .papeles-actor h2 {
+    color: #B3F89F;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#redes-container, #redes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#redes-container a, #redes a {
+    padding: 10px 20px;
+    background-color: #B3F89F;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.papeles-actor {
+    width: 80%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+#papeles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.papel {
+    background-color: #555691;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.papel h3 {
+    margin-bottom: 15px;
+    color: #FDFFB9;
+    background-color: transparent;
+    font-size: 1.1rem;
+}
+
+.papel a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #FDFFB9;
+    background-color: transparent;
+    width: 100%;
+}
+
+.papel img {
+    width: 130px;    /* Ancho fijo */
+    height: 130px;   /* Alto fijo */
+    object-fit: cover; /* Recorta la imagen proporcionalmente para que llene el espacio sin deformarse */
+    border-radius: 15px;
+    background-color: #2a3132;
+}
+
+.papel span {
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: transparent;
+    word-break: break-word;
+}
+
+footer {
+  width: 100%;
+  height: 50px;
+}
+
+/* --- MEDIA QUERIES GENERALES PARA MÓVILES --- */
+@media (max-width: 992px) {
+    .s1, .d1, .fandub, .info-actor {
+        flex-direction: column;
+        width: 90%;
+        padding: 25px;
+    }
+
+    .r1 {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .banner h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hed h1, .hed h2, .intlibreria, .intactores {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .menu {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .menu img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .libreria, #actores, #actores-cap, .papeles-actor {
+        width: 95%;
+    }
+}

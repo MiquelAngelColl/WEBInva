@@ -1,0 +1,118 @@
+[
+    {
+        "nombre": "Helluva Boss",
+        "imagen": "../img/hboss.webp",
+        "descripcion": "Descripción de la primera tarjeta.",
+        "capitulos": [
+            {
+                "id": 1,
+                "numero": 0,
+                "titulo": "MISSION ZERO",
+                "tipo": "capitulo",
+                "video": "https://www.youtube.com/embed/-r9BPsQZF30?si=8Qd7pwWLnImhxKFA",
+                "personajes": [
+                    {
+                        "personaje": 1,
+                        "actor": 1
+                    },
+                    {
+                        "personaje": 3,
+                        "actor": 2
+                    },
+                    {
+                        "personaje": 4,
+                        "actor": 3
+                    },
+                    {
+                        "personaje": 6,
+                        "actor": 5
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "numero": 1,
+                "titulo": "FAMILIA ASESINA",
+                "tipo": "capitulo",
+                "video": "https://www.youtube.com/embed/5qLlGrQ--uQ?si=EAl9EO7vEuk4KArM",
+                "personajes": [
+                    {
+                        "personaje": 1,
+                        "actor": 1
+                    },
+                    {
+                        "personaje": 3,
+                        "actor": 2
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "numero": 1,
+                "titulo": "BELLEZAS DEL INFIERNO",
+                "tipo": "short",
+                "video": "../img/ena.jpg",
+                "personajes": [
+                    {
+                        "personaje": 1,
+                        "actor": 1
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "numero": 2,
+                "titulo": "MISIÓN ANTÁRTIDA",
+                "tipo": "short",
+                "video": "../img/ena.jpg",
+                "personajes": [
+                    {
+                        "personaje": 1,
+                        "actor": 1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "nombre": "ENA",
+        "imagen": "../img/ENA_logo.webp",
+        "descripcion": "Descripción de la primera tarjeta.",
+        "capitulos": [
+            {
+                "id":1,
+                "numero": 1,
+                "titulo": "La subasta",
+                "tipo": "capitulo",
+                "video": "https://www.youtube.com/embed/SD1zTzFMfHo?si=ySc-ZZkcCqt3F3Wo",
+                "personajes": [
+                    {
+                        "personaje": 7,
+                        "actor": 1
+                    },
+                    {
+                        "personaje": 5,
+                        "actor": 2
+                    }
+                ]
+            },
+            {
+                "id":2,
+                "numero": 2,
+                "titulo": "La subasta",
+                "tipo": "capitulo",
+                "video": "https://drive.google.com/file/d/1NKRzswF55TRn42Jmq2We12--F298mMGc/preview",
+                "personajes": [
+                    {
+                        "personaje": 7,
+                        "actor": 1
+                    },
+                    {
+                        "personaje": 5,
+                        "actor": 2
+                    }
+                ]
+            }
+        ]
+    }
+]

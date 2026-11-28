@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor - Invasores Del Fandub</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" href="./img/logo.png">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html"><img src="./img/logo.webp" alt="Logo de Invasores del Fandub"></a></li>
+                    <li><a href="index.html#discord">Discord</a></li>
+                    <li><a href="index.html#redes">Redes</a></li>
+                    <li><a href="libreria.html">Librería</a></li>
+                    <li><a href="actores.html">Actores</a></li>
+                </ul>
+            </nav>
+            <h1 id="nombreFandub"></h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="repro">
+            <iframe
+                id="video"
+                src=""
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <section class="actores-capitulo">
+            <h1>Actores</h1>
+            <div id="actores-cap"></div>
+        </section>
+    </main>
+
+    <script src="./js/repro.js"></script>
+</body>
+</html>
