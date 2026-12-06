@@ -1,4 +1,4 @@
-fetch("../data/actores.json")
+fetch("./data/actores.json")
     .then(response => response.json())
     .then(tarjetas => {
 
