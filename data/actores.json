@@ -3,7 +3,7 @@
         "id": 1,
         "nombre": "RaXyT",
         "seudonimo": "Nombre internet" ,
-        "img": "../img/act/raxyt.jpg",
+        "img": "./img/act/raxyt.jpg",
         "redes": {
             "youtube": "https://youtube.com/@raxyt_va?si=kx0nGTx87EdNkUmH",
             "tiktok": "https://www.tiktok.com/@raxyt_va?_r=1&_t=ZN-9BSWeH2y2f0",
@@ -15,7 +15,7 @@
         "id": 2,
         "nombre": "AshesLaMala",
         "seudonimo": "Nombre internet" ,
-        "img": "../img/act/ashes.webp",
+        "img": "./img/act/ashes.webp",
         "redes": {
             "youtube": "",
             "tiktok": "https://www.tiktok.com/@forgotten.ashes?_r=1&_t=ZN-99EEN2XIkUQ",
@@ -27,7 +27,7 @@
         "id": 3,
         "nombre": "Dai",
         "seudonimo": "Nombre internet",
-        "img": "../img/act/dai.webp",
+        "img": "./img/act/dai.webp",
         "redes": {
             "youtube": "",
             "tiktok": "",
@@ -39,7 +39,7 @@
         "id": 4,
         "nombre": "DiTo",
         "seudonimo": "Nombre internet" ,
-        "img": "../img/act/dito.webp",
+        "img": "./img/act/dito.webp",
         "redes": {
             "youtube": "https://www.youtube.com/@Itsfernandito",
             "tiktok": "https://www.tiktok.com/@diitodubs ",
