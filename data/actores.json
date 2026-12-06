@@ -51,7 +51,7 @@
         "id": 5,
         "nombre": "AlanElBueno",
         "seudonimo": "Nombre internet" ,
-        "img": "../img/act/alan.webp",
+        "img": "./img/act/alan.webp",
         "redes": {
             "youtube": "",
             "tiktok": "",
