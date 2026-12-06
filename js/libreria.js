@@ -1,4 +1,4 @@
-fetch("../data/libreria.json")
+fetch("./data/libreria.json")
     .then(response => response.json())
     .then(tarjetas => {
 
