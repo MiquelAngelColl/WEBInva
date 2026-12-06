@@ -1,7 +1,7 @@
 [
     {
         "nombre": "Helluva Boss",
-        "imagen": "../img/hboss.webp",
+        "imagen": "./img/hboss.webp",
         "descripcion": "Descripción de la primera tarjeta.",
         "capitulos": [
             {
@@ -51,7 +51,7 @@
                 "numero": 1,
                 "titulo": "BELLEZAS DEL INFIERNO",
                 "tipo": "short",
-                "video": "../img/ena.jpg",
+                "video": "./img/ena.jpg",
                 "personajes": [
                     {
                         "personaje": 1,
@@ -76,7 +76,7 @@
     },
     {
         "nombre": "ENA",
-        "imagen": "../img/ENA_logo.webp",
+        "imagen": "./img/ENA_logo.webp",
         "descripcion": "Descripción de la primera tarjeta.",
         "capitulos": [
             {
