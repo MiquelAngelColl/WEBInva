@@ -2,41 +2,41 @@
     {
         "id": 1,
         "nombre": "Blitzo",
-        "img": "../img/pj/blitzo.webp"
+        "img": "./img/pj/blitzo.webp"
     },
     {
         "id": 2,
         "nombre": "Moxxie",
-        "img": "../img/pj/moxxie.webp"
+        "img": "./img/pj/moxxie.webp"
     },
     {
         "id": 3,
         "nombre": "Loona",
-        "img": "../img/pj/loona.webp"
+        "img": "./img/pj/loona.webp"
     },
     {
         "id": 4,
         "nombre": "Millie",
-        "img": "../img/pj/millie.webp"
+        "img": "./img/pj/millie.webp"
     },
     {
         "id": 5,
         "nombre": "MOONY",
-        "img": "../img/pj/moony.png"
+        "img": "./img/pj/moony.png"
     },
     {
         "id": 6,
         "nombre": "Jingle",
-        "img": "../img/pj/jingle.webp"
+        "img": "./img/pj/jingle.webp"
     },
     {
         "id": 7,
         "nombre": "ENA Feliz",
-        "img": "../img/pj/ena.webp"
+        "img": "./img/pj/ena.webp"
     },
     {
         "id": 8,
         "nombre": "ENA Triste",
-        "img": "../img/pj/ena.webp"
+        "img": "./img/pj/ena.webp"
     }
 ]
